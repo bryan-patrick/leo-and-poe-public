@@ -2,7 +2,17 @@
 
 ![App preview](preview.jpg)
 
-Hello! Léo and Poe is a story drive mobile flashcard app I've been building focused around progressing users through stories using flashcards and solving puzzles to learn French.
+## About
+
+Hello! Léo and Poe is a story driven language learning app exclusively for French.
+
+## How it works
+
+- Learn French one word at a time.
+- Study flashcards and complete puzzles to unlock each paragraph.
+- Complete bonus challenges to earn rewards.
+- Discover treasures in Poe's Secret Shop.
+- Collect stamps, discover language tips, and unlock achievements as you earn XP and level up.
 
 ## Built with
 
