@@ -13,7 +13,9 @@ Hello! Léo and Poe is a story driven language learning app exclusively for Fren
 - Study flashcards and complete puzzles to unlock each paragraph.
 - Complete bonus challenges to earn rewards.
 - Discover treasures in Poe's Secret Shop.
+- Complete Léo's Meowathon.
 - Collect stamps, discover language tips, and unlock achievements as you earn XP and level up.
+- Nap probably.
 
 ## Built with
 
