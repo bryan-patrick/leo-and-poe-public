@@ -8,6 +8,7 @@ Hello! Léo and Poe is a story driven language learning app exclusively for Fren
 
 ## How it works
 
+- Read (some pretty awesome) stories.
 - Learn French one word at a time.
 - Study flashcards and complete puzzles to unlock each paragraph.
 - Complete bonus challenges to earn rewards.
