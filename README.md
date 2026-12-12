@@ -43,12 +43,6 @@ The final `n` is generally there to suggest a French nasal sound. It is included
 
 ## A note about AI
 
-Unfortunately, we live in a world where people think something like this can be vibe coded in a weekend with a few prompts.
-
-It cannot.
-
-Léo and Poe took a lot of hard work, dedication, and passion to create. Please be respectful.
-
 ### Where AI was NOT used
 
 The entire original application including the database interface and transactions, the flashcard choice system and UI, the passage read view, the page views, and more, were created without any AI assistance or tooling whatsoever.
