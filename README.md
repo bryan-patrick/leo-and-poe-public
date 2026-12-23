@@ -17,8 +17,7 @@ Hello! Léo and Poe is a story driven language learning app (exclusively for Fre
 
 - [Expo](https://expo.dev/) and [React Native](https://reactnative.dev/)
 - TypeScript and Expo Router
-- SQLite for on-device vocabulary and progress data
-- Jest and React Native Testing Library for tests
+- SQLite and iCloud (for local and cloud progress saves)
 
 ## Pronunciation notes
 
