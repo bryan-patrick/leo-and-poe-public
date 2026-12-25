@@ -7,11 +7,11 @@
 Hello! Léo and Poe is a story driven language learning app (exclusively for French for now).
 
 ## How it works
-
-- Read some stories.
-- Learn French slowly, one word at a time.
-- Collect stamps, discover language tips, and unlock achievements as you earn XP and level up.
-- Nap probably.
+- Read stories word by word
+- Review words with flashcards
+- Solve puzzles
+- Collect stamps and achievements
+- Nap, probably
 
 ## Built with
 
