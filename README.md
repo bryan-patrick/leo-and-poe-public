@@ -43,33 +43,12 @@ Vowels in readable pronunciation are written like this:
 
 The final `n` is generally there to suggest a French nasal sound. It is included often because these guides favor being approachable over exact. That's what IPA is for.
 
-## A note about AI
+### A note on where AI was used
 
-### Where AI was NOT used
-
-The entire original application including the database interface and transactions, the flashcard choice system and UI, the passage read view, the page views, and more, were created without any AI assistance or tooling whatsoever.
-
-All of the textual and learning content is completely original.
-
-All of the illustrations are completely original.
-
-Original photography is used in the application (such as on the flashcard backgrounds). These are stylized version of photos that I took myself.
-
-Squish and Affinity were used for all image optimizations, outline extrusions, and dithering effects (including on the artwork).
-
-### Where AI IS used
-
-Generative AI helps with translations.
-
-Additional features have been built on top of core with AI assistance, such as the cubic bezier curve SVG component used to connect the chapters, or the extension of the flashcard system for Leo's Meowathon to give a couple examples.
-
-AI sets up database migrations on finished chapters and word data.
-
-Earlier versions of the app used AI generated illustrations that I used as placeholders. These have been removed and are no longer used in the project in any way.
-
-## Where did the original repo go?
-
-People - for whatever reason - started cloning the repo (like a lot) so I changed it to private.
+- The original architecture, database systems, learning mechanics, and interface were developed manually without AI assistance.
+- The stories, illustrations, photography, and visual design are my own work.
+- Generative AI is used for selected programming tasks, database migrations, and translation assistance.
+- The application's core learning mechanics do not rely on generative AI.
 
 ## Fonts
 
