@@ -1,4 +1,4 @@
-# A brief history of Léo and Poe
+# Léo and Poe development history
 
 Léo and Poe has gone through quite a few iterations.
 
