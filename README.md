@@ -1,4 +1,4 @@
-# Léo and Poe (currently in private beta)
+# Léo and Poe
 
 ![App preview](imgs/preview.jpg)
 
