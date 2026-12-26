@@ -38,7 +38,7 @@ The focus gradually shifted away from random decks to stories. Several iteration
 
 At some point, I decided that being a software developer wasn't nearly frustrating enough and took up art.
 
-Léo went through several unfortunate transformations while I tried with different techniques, brushes, textures, and styles. I use a Wacom.
+Léo went through several unfortunate transformations while I tried with different techniques, brushes, textures, and styles. I use a Wacom. The bottom right one is my favorite. I dont really use it but it makes me laugh.
 
 <p align="center">
   <img src="history-imgs/Copy%20of%20CHI.jpg" width="48%" alt="Early illustration of Léo">
