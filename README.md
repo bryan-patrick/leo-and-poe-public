@@ -4,7 +4,17 @@
 
 ## About
 
-Hello! Léo and Poe is a story driven language learning app (exclusively for French for now).
+Hi! First of all, this app is not vibe coded.
+
+Léo and Poe is the result of thousands of hours spent in coffee shops, writing code, drawing, rebuilding entire systems, and making seemingly minor decisions that would consume entire weekends.
+
+I believe craftsmanship still matters, even in a world increasingly dismissive of it.
+
+I set out to make a little app to help me learn French. Somewhere along the way, a cat and a raven became an alarming part of my daily life.
+
+I love what I've made, and I hope you enjoy using it, too.
+
+Thank you for giving my two little friends a chance.
 
 ## How it works
 - Read stories word by word
