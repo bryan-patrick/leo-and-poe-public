@@ -1,16 +1,17 @@
 # Léo and Poe (currently in private beta)
 
-![App preview](preview.jpg)
+![App preview](imgs/preview.jpg)
 
 Hello!
 
-Léo and Poe is the result of thousands of hours of writing code, drawing, crafting stories, rebuilding perfectly functional systems, and losing entire weekends to details no reasonable person would ever notice.
-
-I believe craftsmanship still matters, even in a world increasingly dismissive of it. This started as a small side project to help me learn French. Somewhere along the way, a cat and a raven became an alarmingly large part of my daily life.
+Léo and Poe is a side project I started to learn french and never stopped working on. Somewhere along the way, a cat and a raven became an alarmingly large part of my daily life.
 
 I love what I've made, and I hope you enjoy using it as well.
 
+You can find early prototypes, illustrations, and previous iterations of the app in [development history](DEVELOPMENT.md).
+
 ## How it works
+
 - Read stories word by word
 - Review words with flashcards
 - Solve puzzles
@@ -77,15 +78,3 @@ For background, see GitHub's [No License guidance](https://choosealicense.com/no
 ### Copyright
 
 IPA transcriptions are informed by the Québec French pronunciation dictionary by **Marie-Hélène Côté, Université de Lausanne**, converted to the SPPAS format and SAMPA by **Brigitte Bigi, CNRS, Laboratoire Parole et Langage**. They include editorial transcriptions for missing words, inflections, expressions, and context-dependent senses. These estimates are not presented as dictionary-verified or official pronunciations. Per-word provenance, retained dictionary source entries, copyright notices, and license terms are in [data/french/pronunciations](data/french/pronunciations/README.md).
-
-## Development history
-
-Léo and Poe has changed a lot. Many of its original systems have been redesigned or rebuilt entirely as the project has grown.
-
-<p align="center">
-  <img src="original-concept-and-prototype.gif" alt="Original Léo and Poe prototype" width="320">
-</p>
-
-Later on it became something more like this.
-
-![App preview](simple.jpg)
