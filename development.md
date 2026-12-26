@@ -14,7 +14,7 @@ At first, this was a relatively simple flashcard application built in Flutter. T
 
 ## I just kept working on it
 
-My side project kind of took on a life of its own. This introduced Polaroids, themed locations, ranked flashcards, a GitHub inspired visualization of learning progress, along with a lot of experimental puzzles, games and other systems, most of which have since been removed.
+My side project kind of took on a life of its own. This introduced polaroids, themed locations, ranked flashcards, a github sort of visualization of learning progress, along with a lot of experimental puzzles, games and other systems, most of which have since been removed.
 
 <p align="center">
   <img src="history-imgs/first-polaroids.jpg" width="32%" alt="Early Polaroid interface">
