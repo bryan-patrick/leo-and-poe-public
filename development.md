@@ -24,7 +24,7 @@ My side project kind of took on a life of its own. This introduced Polaroids, th
 
 ## From flashcards to stories
 
-The focus gradually shifted away from random decks to stories. Several iterations of the puzzle and reward systems followed, including a full gem currency system.
+The focus gradually shifted away from random decks to stories. Several iterations of the puzzle and reward systems followed, including a full gem currency system (which was removed).
 
 <p align="center">
   <img src="history-imgs/incomplete-home.jpg" width="32%" alt="Unfinished chapter interface">
