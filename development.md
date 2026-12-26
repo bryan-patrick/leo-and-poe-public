@@ -2,9 +2,9 @@
 
 Léo and Poe has gone through quite a few iterations.
 
-## The original Flutter prototype
+## The original Flutter app
 
-Before there was a cat, a raven, or much of a story, there was a relatively simple flashcard application built in Flutter.
+Before there was a cat, a raven, or much of a story, there was a relatively simple flashcard application built in Flutter. I actually ended up really not being a huge fan of Flutter, at least for this.
 
 <p align="center">
   <img src="history-imgs/flutter-app-spread.webp" width="95%" alt="Original Flutter interface">
@@ -16,7 +16,7 @@ Before there was a cat, a raven, or much of a story, there was a relatively simp
 
 ## I just kept working on it
 
-My side project began to take on a personality of its own. This introduced Polaroids, themed locations, ranked flashcards, and a GitHub inspired visualization of learning progress.
+My side project kind of took on a life of its own. This introduced Polaroids, themed locations, ranked flashcards, and a GitHub inspired visualization of learning progress, along with a lot of experimental puzzles, games and systems, most of which have since been removed.
 
 <p align="center">
   <img src="history-imgs/first-polaroids.jpg" width="32%" alt="Early Polaroid interface">
@@ -26,7 +26,7 @@ My side project began to take on a personality of its own. This introduced Polar
 
 ## From flashcards to stories
 
-The focus gradually shifted away from random decks to stories. Several iterations of the puzzle and reward systems followed, including a full gem currency system that was eventually removed.
+The focus gradually shifted away from random decks to stories. Several iterations of the puzzle and reward systems followed, including a full gem currency system.
 
 <p align="center">
   <img src="history-imgs/incomplete-home.jpg" width="32%" alt="Unfinished chapter interface">
@@ -34,11 +34,11 @@ The focus gradually shifted away from random decks to stories. Several iteration
   <img src="history-imgs/jewel-system.jpg" width="32%" alt="Early jewel reward system">
 </p>
 
-## Learning to draw
+## Learning how to make artwork
 
-At some point, I decided that being a software developer wasn't nearly frustrating enough and took up drawing.
+At some point, I decided that being a software developer wasn't nearly frustrating enough and took up art.
 
-Léo went through several unfortunate transformations while I experimented with different techniques, brushes, textures, and styles. I use a Wacom.
+Léo went through several unfortunate transformations while I tried with different techniques, brushes, textures, and styles. I use a Wacom.
 
 <p align="center">
   <img src="history-imgs/Copy%20of%20CHI.jpg" width="48%" alt="Early illustration of Léo">
@@ -52,7 +52,7 @@ Léo went through several unfortunate transformations while I experimented with 
 
 ## The little things
 
-Collectible stamps were introduced because the project apparently wasn't consuming enough of my time already.
+Collectible stamps were introduced because the project apparently wasn't consuming enough of my time already. Here are a few of the early ideas I had.
 
 <p align="center">
   <img src="history-imgs/vendredi.jpg" width="32%" alt="Friday stamp concept">
@@ -66,7 +66,7 @@ Collectible stamps were introduced because the project apparently wasn't consumi
 
 ## We're getting close!
 
-The app is feature complete! We're on content creation now and release polish. It's currently up on testflight and I'm working on the google play store. The content takes some time to write but we are getting there.
+The app is feature complete, and I'm mostly working on content creation and release polish. It's currently up on testflight and I'm working on the google play store. The content takes some time to write but it's getting there!
 
 <p align="center">
   <img src="history-imgs/currentish.jpg" width="100%" alt="An illustration inside the stamp album">
