@@ -4,7 +4,7 @@ Léo and Poe has gone through quite a few iterations.
 
 ## The original Flutter app
 
-Before there was a cat, a raven, or much of a story, there was a relatively simple flashcard application built in Flutter. I actually ended up really not being a huge fan of Flutter, at least for this.
+At first, this was a relatively simple flashcard application built in Flutter. The idea was I just wanted an app for flashcards. I actually ended up really not being a huge fan of Flutter, at least for this.
 
 <p align="center">
   <img src="history-imgs/flutter-app-spread.webp" width="95%" alt="Original Flutter interface">
@@ -16,7 +16,7 @@ Before there was a cat, a raven, or much of a story, there was a relatively simp
 
 ## I just kept working on it
 
-My side project kind of took on a life of its own. This introduced Polaroids, themed locations, ranked flashcards, and a GitHub inspired visualization of learning progress, along with a lot of experimental puzzles, games and systems, most of which have since been removed.
+My side project kind of took on a life of its own. This introduced Polaroids, themed locations, ranked flashcards, a GitHub inspired visualization of learning progress, along with a lot of experimental puzzles, games and other systems, most of which have since been removed.
 
 <p align="center">
   <img src="history-imgs/first-polaroids.jpg" width="32%" alt="Early Polaroid interface">
