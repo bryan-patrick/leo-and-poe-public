@@ -78,6 +78,14 @@ For background, see GitHub's [No License guidance](https://choosealicense.com/no
 
 IPA transcriptions are informed by the Québec French pronunciation dictionary by **Marie-Hélène Côté, Université de Lausanne**, converted to the SPPAS format and SAMPA by **Brigitte Bigi, CNRS, Laboratoire Parole et Langage**. They include editorial transcriptions for missing words, inflections, expressions, and context-dependent senses. These estimates are not presented as dictionary-verified or official pronunciations. Per-word provenance, retained dictionary source entries, copyright notices, and license terms are in [data/french/pronunciations](data/french/pronunciations/README.md).
 
-## Preview
+## Development history
+
+Léo and Poe has changed a lot. Many of its original systems have been redesigned or rebuilt entirely as the project has grown.
+
+<p align="center">
+  <img src="original-concept-and-prototype.gif" alt="Original Léo and Poe prototype" width="320">
+</p>
+
+Later on it became something more like this.
 
 ![App preview](simple.jpg)
