@@ -2,8 +2,6 @@
 
 ![App preview](preview.jpg)
 
-## About
-
 Hello!
 
 Léo and Poe is the result of thousands of hours of writing code, drawing, crafting stories, rebuilding perfectly functional systems, and losing entire weekends to details no reasonable person would ever notice.
