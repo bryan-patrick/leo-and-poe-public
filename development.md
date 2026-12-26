@@ -48,7 +48,7 @@ Léo went through several unfortunate transformations while I tried with differe
       <img src="history-imgs/leo-loves-you.jpg" width="45%" alt="An illustration inside the stamp album">
 </p>
 
-## The little things
+## Stamps
 
 Collectible stamps were introduced because the project apparently wasn't consuming enough of my time already. Here are a few of the early ideas I had.
 
