@@ -8,7 +8,7 @@ Léo and Poe is a side project I started to learn french and never stopped worki
 
 I love what I've made, and I hope you enjoy using it as well.
 
-You can find early prototypes, illustrations, and previous iterations of the app in [development history](DEVELOPMENT.md).
+You can find early prototypes, illustrations, and previous iterations of the app in [development history](development.md).
 
 ## How it works
 
