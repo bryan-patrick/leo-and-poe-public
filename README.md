@@ -1,20 +1,18 @@
-# Léo and Poe
+# Léo and Poe (currently in private beta)
 
 ![App preview](preview.jpg)
 
 ## About
 
-Hi! First of all, this app is not vibe coded.
+Hello!
 
-Léo and Poe is the result of thousands of hours spent in coffee shops, writing code, drawing, rebuilding entire systems, and making seemingly minor decisions that would consume entire weekends.
+First of all, this app is not vibe coded.
 
-I believe craftsmanship still matters, even in a world increasingly dismissive of it.
+Léo and Poe is the result of thousands of hours of writing code, drawing (terribly), crafting stories, rebuilding perfectly functional systems, and losing entire weekends to details no reasonable person would ever notice.
 
-I set out to make a little app to help me learn French. Somewhere along the way, a cat and a raven became an alarming part of my daily life.
+I believe craftsmanship still matters, even in a world increasingly dismissive of it. This started as a small side project to help me learn French. Somewhere along the way, a cat and a raven became an alarming part of my daily life.
 
-I love what I've made, and I hope you enjoy using it, too.
-
-Thank you for giving my two little friends a chance.
+I love what I've made, and I hope you enjoy using it as well.
 
 ## How it works
 - Read stories word by word
@@ -25,9 +23,12 @@ Thank you for giving my two little friends a chance.
 
 ## Built with
 
-- [Expo](https://expo.dev/) and [React Native](https://reactnative.dev/)
-- TypeScript and Expo Router
-- SQLite and iCloud (for local and cloud progress saves)
+- [Expo](https://expo.dev/)
+- [React Native](https://reactnative.dev/)
+- [Expo Router](https://docs.expo.dev/router/introduction/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [SQLite](https://www.sqlite.org/)
+- [CloudKit](https://developer.apple.com/icloud/cloudkit/)
 
 ## Pronunciation notes
 
@@ -74,20 +75,6 @@ Earlier versions of the app used AI generated illustrations that I used as place
 
 People - for whatever reason - started cloning the repo (like a lot) so I changed it to private.
 
-## Ownership and permissions
-
-Léo and Poe is a personal, proprietary project by Bryan Patrick. All rights reserved for original project materials owned by Bryan Patrick, except where a separate license applies. Public visibility does not make these materials open source or public domain, and no public license is granted to use or reuse them. See [LICENSE](LICENSE) for the full notice and its exceptions.
-
-Third-party materials and adaptations covered by their licenses retain those licenses, including the [dictionary-derived pronunciation data](data/french/pronunciations/README.md). The proprietary notice does not override those licenses, applicable law, GitHub's terms, or separate written agreements.
-
-Outside contributions and pull requests are not accepted. See [CONTRIBUTING.md](CONTRIBUTING.md).
-
-For background, see GitHub's [No License guidance](https://choosealicense.com/no-permission/).
-
-### Copyright
-
-IPA transcriptions are informed by the Québec French pronunciation dictionary by **Marie-Hélène Côté, Université de Lausanne**, converted to the SPPAS format and SAMPA by **Brigitte Bigi, CNRS, Laboratoire Parole et Langage**. They include editorial transcriptions for missing words, inflections, expressions, and context-dependent senses. These estimates are not presented as dictionary-verified or official pronunciations. Per-word provenance, retained dictionary source entries, copyright notices, and license terms are in [data/french/pronunciations](data/french/pronunciations/README.md).
-
 ## Fonts
 
 **Lexend**: interface and the "readable" pronunciations.
@@ -101,6 +88,20 @@ IPA transcriptions are informed by the Québec French pronunciation dictionary b
 Fonts live in `src/app/assets/fonts/`, loaded with Expo's `useFonts`.
 
 [Adding custom fonts in React Native](https://blog.logrocket.com/how-to-add-custom-fonts-react-native/)
+
+## Ownership and permissions
+
+Léo and Poe is a personal, proprietary project by Bryan Patrick. All rights reserved for original project materials owned by Bryan Patrick, except where a separate license applies. Public visibility does not make these materials open source or public domain, and no public license is granted to use or reuse them. See [LICENSE](LICENSE) for the full notice and its exceptions.
+
+Third-party materials and adaptations covered by their licenses retain those licenses, including the [dictionary-derived pronunciation data](data/french/pronunciations/README.md). The proprietary notice does not override those licenses, applicable law, GitHub's terms, or separate written agreements.
+
+Outside contributions and pull requests are not accepted. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+For background, see GitHub's [No License guidance](https://choosealicense.com/no-permission/).
+
+### Copyright
+
+IPA transcriptions are informed by the Québec French pronunciation dictionary by **Marie-Hélène Côté, Université de Lausanne**, converted to the SPPAS format and SAMPA by **Brigitte Bigi, CNRS, Laboratoire Parole et Langage**. They include editorial transcriptions for missing words, inflections, expressions, and context-dependent senses. These estimates are not presented as dictionary-verified or official pronunciations. Per-word provenance, retained dictionary source entries, copyright notices, and license terms are in [data/french/pronunciations](data/french/pronunciations/README.md).
 
 ## Preview
 
