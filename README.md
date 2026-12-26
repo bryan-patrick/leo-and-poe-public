@@ -44,13 +44,6 @@ Vowels in readable pronunciation are written like this:
 
 The final `n` is generally there to suggest a French nasal sound. It is included often because these guides favor being approachable over exact. That's what IPA is for.
 
-## A note on AI
-
-- The original architecture, database systems, learning mechanics, and interface were developed manually without AI assistance. Usually in a coffee shop somewhere.
-- The stories, illustrations, photography, and visual design are my own work.
-- Generative AI is used for selected programming tasks, database migrations, and translation assistance.
-- The application's core learning mechanics do not rely on generative AI.
-
 ## Fonts
 
 **Lexend**: interface and the "readable" pronunciations.
