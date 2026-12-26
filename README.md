@@ -6,9 +6,7 @@
 
 Hello!
 
-First of all, this app is not vibe coded.
-
-Léo and Poe is the result of thousands of hours of writing code, drawing (terribly), crafting stories, rebuilding perfectly functional systems, and losing entire weekends to details no reasonable person would ever notice.
+Léo and Poe is the result of thousands of hours of writing code, drawing, crafting stories, rebuilding perfectly functional systems, and losing entire weekends to details no reasonable person would ever notice.
 
 I believe craftsmanship still matters, even in a world increasingly dismissive of it. This started as a small side project to help me learn French. Somewhere along the way, a cat and a raven became an alarmingly large part of my daily life.
 
