@@ -1,8 +1,8 @@
 # Léo and Poe development history
 
-Léo and Poe has gone through quite a few iterations.
+Léo and Poe has gone through a few iterations.
 
-At first, this was a relatively simple flashcard application built in Flutter. The idea was I just wanted an app for flashcards. I actually ended up really not being a huge fan of Flutter, at least for this.
+At first, this was a pretty simple flashcard application I built in Flutter. The idea was I just wanted an app for flashcards. I actually ended up really not being a huge fan of Flutter, at least for this.
 
 <p align="center">
   <img src="history-imgs/flutter-app-spread.webp" width="95%" alt="Original Flutter interface">
