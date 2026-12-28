@@ -2,9 +2,7 @@
 
 Léo and Poe is a side project I started to help me learn French and I never stopped working on it. Somewhere along the way, a cat and a raven became an alarmingly large part of my everyday life.
 
-I love what I've made, and I hope you enjoy using it as well.
-
-You can find early prototypes, illustrations, and previous iterations of the app in [development history](development.md).
+Early prototypes, illustrations, and previous iterations of the app are in [development history](development.md).
 
 ![App preview](imgs/preview.jpg)
 
