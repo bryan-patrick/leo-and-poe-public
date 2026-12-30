@@ -1,6 +1,6 @@
 # Hello!
 
-Léo and Poe is a side project I started to help me learn French and I never stopped working on it. At some point a cat and a raven became an alarmingly large part of my everyday life.
+Léo and Poe is a side project I started to help me learn French and I never stopped working on it. At some point a cat and raven became an alarmingly large part of my everyday life.
 
 Early prototypes, illustrations, and previous iterations of the app are in [development history](development.md).
 
