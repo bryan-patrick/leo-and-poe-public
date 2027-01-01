@@ -4,7 +4,7 @@ Léo and Poe is a side project I started to help me learn French and I never sto
 
 Early prototypes, illustrations, and previous iterations of the app are in [🕰️ development history 🕰️](development.md).
 
-![App preview](imgs/preview.jpg)
+*New preview coming soon*
 
 ## How it works
 
